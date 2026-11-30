@@ -73,7 +73,7 @@
     "images/home/IMG_tide_pool_vase_top.jpg": [480, 640],
     "images/home/IMG_tall_candlesticks_candles_wide.jpg": [480, 640],
     "images/home/IMG_tall_candlesticks_candles_tall.jpg": [357, 800],
-    "images/home/IMG_starfish_candlestick_front.jpg": [480, 640],
+    "images/home/IMG_starfish_candlestick_front.jpg": [379, 640],
     "images/home/IMG_starfish_candlestick_closeup.jpg": [480, 640],
     "images/home/IMG_starfish_candlestick_low_angle.jpg": [506, 640],
     "images/home/IMG_starfish_candlestick_top.jpg": [640, 624]
