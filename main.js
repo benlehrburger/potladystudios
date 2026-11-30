@@ -11,6 +11,7 @@
     { id: 17, cat: "garden", src: "images/garden/IMG_flower_brown_bud.jpg", title: "Garden Pods", note: "These pods open up like little seed cases — I like tucking them into beds and planters where they catch the eye among the greenery.", extra: ["images/garden/IMG_flower_pod_opening.jpg", "images/garden/IMG_0199.jpg", "images/garden/IMG_0212.jpg", "images/garden/IMG_0065.jpg", "images/garden/IMG_flower_pumpkin_orange.jpg", "images/garden/IMG_flower_cream_bulb.jpg", "images/garden/IMG_flower_beaded_sphere.jpg"] },
     { id: 3,  cat: "home",   src: "images/home/IMG_framed_ceramic_tiles.jpg", title: "Ceramic Tile Wall Art", note: "I enjoyed experimenting with different shapes, styles and sizes with these individual slab built tiles which I mounted. They look great hanging indoors or on a covered outdoor space. I also think they work in modern, MCM, or more vintage spaces (like mine!)." },
     { id: 16, cat: "home",   src: "images/home/IMG_tide_pool_vase_front.jpg", title: "Tide Pool Vase", extra: ["images/home/IMG_tide_pool_vase_top.jpg"] },
+    { id: 18, cat: "home",   src: "images/home/IMG_starfish_candlestick_front.jpg", title: "Starfish Candlestick", extra: ["images/home/IMG_starfish_candlestick_closeup.jpg", "images/home/IMG_starfish_candlestick_low_angle.jpg", "images/home/IMG_starfish_candlestick_top.jpg"] },
     { id: 4,  cat: "home",   src: "images/home/IMG_tile_mosaic_terrace_angle.jpg", note: "This was a commission for an MCM tile wall art piece for a terrace in San Francisco overlooking Mission Bay. It was assembled on site." },
     { id: 5,  cat: "garden", extraCats: ["home"], src: "images/garden/IMG_face_masks_tree.jpg", caption: "Ceramic face masks on a tree", note: "For these Picasso inspired masks I experimented with underglaze in different saturations. They give color and interest to my front garden which is shady and attracts flower-eating deer. Of course these would look great indoors as well.", extra: ["images/garden/IMG_face_masks_tree_2.jpg", "images/garden/IMG_face_masks_tree_3.jpg"] },
     { id: 6,  cat: "garden", extraCats: ["totems"], src: "images/totems/IMG_totem_planter_column.jpg", caption: "Red Clay Planter Totem", note: "I built this using a red clay and chose to keep the natural color and not to glaze it. I added the design using white underglaze and stencils. I keep this outside all winter and enjoy planting it with annuals in the spring." },
@@ -71,7 +72,11 @@
     "images/home/IMG_tide_pool_vase_front.jpg": [480, 640],
     "images/home/IMG_tide_pool_vase_top.jpg": [480, 640],
     "images/home/IMG_tall_candlesticks_candles_wide.jpg": [480, 640],
-    "images/home/IMG_tall_candlesticks_candles_tall.jpg": [357, 800]
+    "images/home/IMG_tall_candlesticks_candles_tall.jpg": [357, 800],
+    "images/home/IMG_starfish_candlestick_front.jpg": [480, 640],
+    "images/home/IMG_starfish_candlestick_closeup.jpg": [480, 640],
+    "images/home/IMG_starfish_candlestick_low_angle.jpg": [506, 640],
+    "images/home/IMG_starfish_candlestick_top.jpg": [640, 624]
   };
 
   var CAT_LABELS = { garden: "Garden Pieces", home: "Home Decor", totems: "Totems" };
