@@ -47,7 +47,7 @@
     "images/garden/IMG_flower_cream_bulb.jpg": [508, 640],
     "images/garden/IMG_flower_beaded_sphere.jpg": [505, 640],
     "images/garden/IMG_flower_cone_tower.jpg": [480, 640],
-    "images/home/IMG_framed_ceramic_tiles.jpg": [480, 640],
+    "images/home/IMG_framed_ceramic_tiles.jpg": [503, 640],
     "images/home/IMG_tile_mosaic_terrace_angle.jpg": [480, 640],
     "images/garden/IMG_face_masks_tree.jpg": [480, 640],
     "images/garden/IMG_face_masks_tree_2.jpg": [480, 640],
