@@ -14,7 +14,7 @@
     { id: 18, cat: "home",   src: "images/home/IMG_starfish_candlestick_front.jpg", title: "Starfish Candlestick", extra: ["images/home/IMG_starfish_candlestick_closeup.jpg", "images/home/IMG_starfish_candlestick_low_angle.jpg", "images/home/IMG_starfish_candlestick_top.jpg"] },
     { id: 19, cat: "home",   src: "images/home/IMG_reef_trinket_dish_top.jpg", title: "Imagined Reef Trinket Dish", note: "Part of my Imagined Reef series. A little catch-all dish, beaded rim with a cluster of reef-inspired texture tucked in one corner.", extra: ["images/home/IMG_reef_trinket_dish_angle.jpg", "images/home/IMG_reef_soap_dish_top.jpg"] },
     { id: 20, cat: "home",   src: "images/home/IMG_reef_soap_dish_angle.jpg", title: "Imagined Reef Soap Dish", note: "Part of my Imagined Reef series. A simple scalloped dish sized for soap, with the same reef texture clustered at the edges.", extra: ["images/home/IMG_reef_soap_dish_both_ends.jpg"] },
-    { id: 21, cat: "home",   src: "images/home/IMG_reef_oval_dish_top.jpg", title: "Imagined Reef Oval Dish", note: "Part of my Imagined Reef series. A larger oval tray with twisted handles on each end and reef texture clustered at both sides.", extra: ["images/home/IMG_reef_oval_dish_angle.jpg", "images/home/IMG_reef_oval_dish_side.jpg", "images/home/IMG_reef_oval_dish_handle.jpg"] },
+    { id: 21, cat: "home",   src: "images/home/IMG_reef_oval_dish_side.jpg", title: "Imagined Reef Oval Dish", note: "Part of my Imagined Reef series. A larger oval tray with twisted handles on each end and reef texture clustered at both sides.", extra: ["images/home/IMG_reef_oval_dish_handle.jpg"] },
     { id: 4,  cat: "home",   src: "images/home/IMG_tile_mosaic_terrace_angle.jpg", title: "MCM Terrace Commission", note: "This was a commission for an MCM tile wall art piece for a terrace in San Francisco overlooking Mission Bay. It was assembled on site." },
     { id: 5,  cat: "garden", extraCats: ["home"], src: "images/garden/IMG_face_masks_tree.jpg", caption: "Ceramic face masks", note: "For these Picasso inspired masks I experimented with underglaze in different saturations. They give color and interest to my front garden which is shady and attracts flower-eating deer. Of course these would look great indoors as well.", extra: ["images/garden/IMG_face_masks_tree_2.jpg", "images/garden/IMG_face_masks_tree_3.jpg"] },
     { id: 6,  cat: "garden", extraCats: ["totems"], src: "images/totems/IMG_totem_planter_column.jpg", caption: "Red Clay Planter Totem", note: "I built this using a red clay and chose to keep the natural color and not to glaze it. I added the design using white underglaze and stencils. I keep this outside all winter and enjoy planting it with annuals in the spring." },
@@ -85,8 +85,6 @@
     "images/home/IMG_reef_soap_dish_top.jpg": [640, 507],
     "images/home/IMG_reef_soap_dish_angle.jpg": [640, 486],
     "images/home/IMG_reef_soap_dish_both_ends.jpg": [640, 581],
-    "images/home/IMG_reef_oval_dish_top.jpg": [552, 640],
-    "images/home/IMG_reef_oval_dish_angle.jpg": [640, 468],
     "images/home/IMG_reef_oval_dish_side.jpg": [640, 318],
     "images/home/IMG_reef_oval_dish_handle.jpg": [640, 470]
   };
