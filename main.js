@@ -117,7 +117,7 @@
         '<img src="' + thumbOf(p.src) + '"' + dimAttr + ' alt="' + (titleOf(p) || (CAT_LABELS[p.cat] + ' ' + p.id)) + '" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\'' + p.src + '\'">' +
         (extraCount ? '<span class="piece-count">+' + extraCount + '</span>' : '') +
         '<figcaption>' +
-          '<span class="piece-no">' + String(p.id).padStart(2, "0") + '</span>' +
+          '<span class="piece-no">' + String(i + 1).padStart(2, "0") + '</span>' +
         '</figcaption>' +
       '</div>' +
       (titleOf(p) ? '<div class="piece-caption">' + titleOf(p) + '</div>' : '');
