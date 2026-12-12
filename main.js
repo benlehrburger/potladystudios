@@ -231,8 +231,12 @@
     lbTitle.textContent = t || CAT_LABELS[p.cat];
     setField(lbNoteField, lbNote, p.note);
     setField(lbSizeField, lbSize, p.size);
-    lbIdx.textContent = String(current + 1).padStart(2, "0");
-    lbTotal.textContent = String(visible.length).padStart(2, "0");
+    // Always show this piece's fixed position in the full gallery (matching
+    // the number on its grid tile), not its position within whatever filter
+    // happens to be active — so the number stays a stable way to reference
+    // a piece regardless of which filter was used to get here.
+    lbIdx.textContent = String(PIECES.indexOf(p) + 1).padStart(2, "0");
+    lbTotal.textContent = String(PIECES.length).padStart(2, "0");
   }
 
   document.querySelector(".lb-close").addEventListener("click", closeLightbox);
